@@ -47,8 +47,12 @@ Following the YT tutorial mentioned above: https://www.youtube.com/watch?v=IuRWq
 <br/>
 
 # Jellyfin : Media Server/Player
-Official doc here: https://jellyfin.org/docs/general/installation/container/
+Official doc here: https://jellyfin.org/docs/general/installation/container/ <br/>
 Docker Hub page here: https://hub.docker.com/r/linuxserver/jellyfin
 - Just create the docker-compose.yml file and where your movies and shows folders will be located and then just run the command: `docker compose up -d` in the folder where the docker-compose.yml file is. (see docker-compose.yml file in repo)
 - Then, login into NPM and create another proxy host and point it to the jellyfin container and to the port `8096`
 - Access your jellyfin web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
