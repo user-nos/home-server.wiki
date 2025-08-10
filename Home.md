@@ -2,7 +2,7 @@ Welcome to the HomeServer wiki!
 
 
 # Table of Contents
-* Set up HomeServer first
+* [Set up HomeServer first](https://github.com/user-nos/Home-Server/wiki/Set-up-HomeServer)
 * Setting up services
   * Samba / SMB : Network storage
 
