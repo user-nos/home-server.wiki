@@ -22,3 +22,23 @@ Following the YT tutorial mentioned above: https://www.youtube.com/watch?v=IuRWq
   - Run `sudo smbpasswd -a youruser` ("youruser" needs to be replaced with your username) and set a password for samba
   - Restart Samba with : ```sudo systemctl restart smbd```
   - Next, follow the steps in this guide to setup your shared storage on Windows, Mac: https://chriskalos.notion.site/5d5ff30f9bdd4dfbb9ce68f0d914f1f6?pvs=25
+
+<br/>
+<br/>
+
+# Domain Name + Nginx Proxy Manager / NPM : Setting up domain names instead of remembering ip address and port numbers for each service
+ Official github here: https://github.com/NginxProxyManager/nginx-proxy-manager <br/>
+ Following the YT tutorial mentioned above: https://www.youtube.com/watch?v=qlcVx-k-02E <br/>
+ - Go to www.duckdns.org to create a completely free domain name for your homeserver
+ - Next, create the docker-compose file for the NPM container (see docker-compose file in the project)
+   - create a docker network first as described in npm documentation so all your docker containers can be put on the same network: ```docker network create npm```
+   - see docker-compose file to see how container is put on the network created which is basically add these lines to all other docker-compose files for other services so NPM can find/access/connect to them:
+     ```
+     networks:
+       default:
+          external: true
+          name: npm
+     ```
+ - Navigate to the folder where you create the docker-compose.yml file and run it with the command: ```docker-compose up -d```
+ - After the NPM container is created, navigate to it by opening its web UI at your-homeserver-ip:81, get the default login credentials on NPM documentation or github
+ - Up next, follow up the YT video tutorial to create your SSL certificate and then your first proxy host which is the NPM web UI itself
