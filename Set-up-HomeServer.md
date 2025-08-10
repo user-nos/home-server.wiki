@@ -1,4 +1,4 @@
-# Steps to follow
+# Steps & Links
 1. First need to install Ubuntu Server LTS version from here: https://ubuntu.com/download/server
      - Remember to **uncheck** "Set up this drive as an LVM group" else it will partition your drive into many partitions.
      - You also need to reverse a static IP address (internal: meaning on your home network and not with your ISP or whatever) for your home server to make accessing it later on much easier (optional). Using this YT video as a reference: https://www.youtube.com/watch?v=IuRWqzfX1ik
