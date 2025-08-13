@@ -56,3 +56,13 @@ Docker Hub page here: https://hub.docker.com/r/linuxserver/jellyfin
 <br/>
 <br/>
 
+# Dockge : Docker Management Web UI / Simpler alternative to Portainer
+Official webpage here: https://dockge.kuma.pet/
+- A sample docker-compose file is found on the official webpage, or you can just check the docker-compose file in this repo
+- Simply start the container up with the command `docker compose up -d`
+- Then, login into NPM and create another proxy host and point it to the dockge container and to the port `5001`
+- Access your dockge web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
