@@ -1,7 +1,7 @@
 # Steps & Links
 1. First need to install Ubuntu Server LTS version from here: https://ubuntu.com/download/server
      - Remember to **uncheck** `Set up this drive as an LVM group` else it will partition your drive into many partitions.
-     - You also need to reverse a static IP address (internal: meaning on your home network and not with your ISP or whatever) for your home server to make accessing it later on much easier (optional). Using this YT video as a reference: https://www.youtube.com/watch?v=IuRWqzfX1ik
+     - You also need to reserve a static IP address (internal: meaning on your home network and not with your ISP or whatever) for your home server to make accessing it later on much easier (optional). Using this YT video as a reference: https://www.youtube.com/watch?v=IuRWqzfX1ik
 2. Once that's done or when going through the installation process, install ***docker*** and ***docker-compose*** or check steps later down where to install docker if it was not installed during installation of ubuntu server.
 3. Once installation is completed, you can then SSH into the server by opening a command prompt and typing: <br/>
    ```
