@@ -28,3 +28,7 @@
    curl -fsSL https://get.docker.com -o get-docker.sh
    sudo sh ./get-docker.sh --dry-run
    ```
+   - after docker installation is done, you can run these commands to be able to use docker commands without `sudo`: <br/>
+   ```
+   sudo usermod -aG docker <your_user>
+   ```
