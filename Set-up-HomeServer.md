@@ -22,17 +22,17 @@
      Make sure to have `nano` installed first, it is a text editing application or use something else you are familiar with.<br/>
      Then, uncomment the following lines: `HandleSuspendKey`, `HandleLidSwitch`, `HandleLidSwitchDocked` and change their values to `ignore`. Save the file and exit the file by pressing `Ctrl + X` then `Y` then `Enter`.
    - Need to restart the `systemd` service for the changes to apply using the command: 
-   ```
-   sudo systemctl restart systemd-logind
-   ```
+     ```
+     sudo systemctl restart systemd-logind
+     ```
 5. Installing docker when the ubuntu server has finished installing:
    - official website: https://docs.docker.com/engine/install/ubuntu/
    - you basically just need to run the commands in the documentation above: <br/>
-   ```
-   curl -fsSL https://get.docker.com -o get-docker.sh
-   sudo sh ./get-docker.sh --dry-run
-   ```
+     ```
+     curl -fsSL https://get.docker.com -o get-docker.sh
+     sudo sh ./get-docker.sh --dry-run
+     ```
    - after docker installation is done, you can run these commands to be able to use docker commands without `sudo`: <br/>
-   ```
-   sudo usermod -aG docker <your_user>
-   ```
+     ```
+     sudo usermod -aG docker <your_user>
+     ```
