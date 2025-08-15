@@ -8,6 +8,7 @@ Welcome to the HomeServer wiki!
   * [Domain Name + Nginx Proxy Manager / NPM : Setting up domain names instead of remembering ip address and port numbers for each service](https://github.com/user-nos/Home-Server/wiki/Setting-up-services#domain-name--nginx-proxy-manager--npm--setting-up-domain-names-instead-of-remembering-ip-address-and-port-numbers-for-each-service)
   * [Jellyfin : Media Server/Player](https://github.com/user-nos/Home-Server/wiki/Setting-up-services#jellyfin--media-serverplayer)
   * [Dockge : Docker Management Web UI / Simpler alternative to Portainer](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#dockge--docker-management-web-ui--simpler-alternative-to-portainer)
+  * [QBittorrent + Gluetun (VPN tunnel using free protonvpn)](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#qbittorrent--gluetun-vpn-tunnel-using-free-protonvpnv)
 
 
 <br/>
