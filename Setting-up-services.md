@@ -37,7 +37,9 @@ sudo smbpasswd -a youruser
 ```
 sudo systemctl restart smbd
 ```
-  - Next, follow the steps in this guide to setup your shared storage on Windows, Mac: https://chriskalos.notion.site/5d5ff30f9bdd4dfbb9ce68f0d914f1f6?pvs=25
+  - Next, follow the steps in this guide to setup your shared storage on Windows, Mac: https://chriskalos.notion.site/5d5ff30f9bdd4dfbb9ce68f0d914f1f6?pvs=25. which basically (for windows) is:
+    - On your Windows PC, you can right-click This PC in the Explorer, and select Map network drive.
+    - Input two backslashes followed by the IP of your server, make sure it’s valid by clicking “Browse” and seeing if your files are in there as they should be.
 
 <br/>
 <br/>
