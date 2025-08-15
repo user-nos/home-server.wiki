@@ -85,8 +85,8 @@ Official webpage here: https://dockge.kuma.pet/
 <br/>
 
 # QBittorrent + Gluetun (VPN tunnel using free protonvpn) 
-Get docker compose sample for qbittorrent here: https://docs.linuxserver.io/images/docker-qbittorrent/#docker-compose-recommended-click-here-for-more-info
-Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/blob/main/setup/providers/protonvpn.md
+Get docker compose sample for qbittorrent here: https://docs.linuxserver.io/images/docker-qbittorrent/#docker-compose-recommended-click-here-for-more-info <br/>
+Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/blob/main/setup/providers/protonvpn.md  <br/>
 - Run the docker-compose.yml file in this repo already configured for protonvpn with `docker compose up -d`
 - Obviously you need to check the volumes whether you need to create them or change them according to your path
 - Also need to put your private_key from protonvpn in the docker-compose file before running it, how to get the key is described in the gluetun-wiki github repo
