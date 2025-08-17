@@ -91,3 +91,4 @@ Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/bl
 - Obviously you need to check the volumes whether you need to create them or change them according to your path
 - Also need to put your private_key from protonvpn in the docker-compose file before running it, how to get the key is described in the gluetun-wiki github repo  <br/>
 **Note**: this instance of gluetun + qbittorrent is running on a different machine for me, therefore not using NPM for this one and will just access it via the machine's ip address and port directly.
+**Edit**: Upon using these services, it can be noticed that downloads are not that good when using free vpn given, so unfortunately either you go for a paid vpn that provides good download speed or just torrent without vpn
