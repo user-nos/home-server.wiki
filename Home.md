@@ -9,6 +9,7 @@ Welcome to the HomeServer wiki!
   * [Jellyfin : Media Server/Player](https://github.com/user-nos/Home-Server/wiki/Setting-up-services#jellyfin--media-serverplayer)
   * [Dockge : Docker Management Web UI / Simpler alternative to Portainer](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#dockge--docker-management-web-ui--simpler-alternative-to-portainer)
   * [QBittorrent](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#qbittorrent--gluetun-vpn-tunnel-using-free-protonvpn)
+  * [Uptime-Kuma : Services monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#uptime-kuma--services-monitoring)
 
 
 <br/>
