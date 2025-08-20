@@ -84,7 +84,7 @@ Official webpage here: https://dockge.kuma.pet/
 <br/>
 <br/>
 
-# QBittorrent + Gluetun (VPN tunnel using free protonvpn)
+# QBittorrent ~~+ Gluetun (VPN tunnel using free protonvpn)~~
 Get docker compose sample for qbittorrent here: https://docs.linuxserver.io/images/docker-qbittorrent/#docker-compose-recommended-click-here-for-more-info <br/>
 Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/blob/main/setup/providers/protonvpn.md  <br/>
 - Run the docker-compose.yml file in this repo already configured for protonvpn with `docker compose up -d`
@@ -92,3 +92,20 @@ Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/bl
 - Also need to put your private_key from protonvpn in the docker-compose file before running it, how to get the key is described in the gluetun-wiki github repo  <br/>  
 **Note**: this instance of gluetun + qbittorrent is running on a different machine for me, therefore not using NPM for this one and will just access it via the machine's ip address and port directly.  
 **Edit**: Upon using these services, it can be noticed that downloads are not that good when using free vpn given, so unfortunately either you go for a paid vpn that provides good download speed or just torrent without vpn
+
+<br/>
+<br/>
+
+# Uptime-Kuma : Services monitoring
+Official github page here: https://github.com/louislam/uptime-kuma  
+- To deploy Uptime Kuma using Docker Compose, a `docker-compose.yml` file is created to define the service and its configuration. This method simplifies the setup and management of the Uptime Kuma instance.  
+- This time around, we are using a Volume for Data Persistence: A Docker volume is created (e.g., uptime-kuma-data) and mounted to the container's data directory (/app/data). This ensures that Uptime Kuma's configuration, database, and logs persist even if the container is recreated or updated.
+- The `docker-compose.yml` is available in this repo
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, create the volume, and start the Uptime Kuma container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the uptimekuma container and to the port `3001`
+- Access your uptimekuma web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
