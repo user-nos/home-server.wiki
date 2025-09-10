@@ -109,3 +109,16 @@ Official github page here: https://github.com/louislam/uptime-kuma
 <br/>
 <br/>
 
+# Filebrowser : Server File Management Web UI
+Official page here: https://filebrowser.org/index.html  
+Filebrowser is a self-hosted file managing interface that allows you to manage files and directories through a web interface. It's a simple and convenient way to access, upload, and manage your files remotely.  
+- Create a subfolder for 'filebrowser'
+- Create a docker compose file for it (available in this repo)
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the Filebrowser container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the filebrowser container and to the port `80`
+- Access your filebrowser web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
