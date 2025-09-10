@@ -10,6 +10,7 @@ Welcome to the HomeServer wiki!
   * [Dockge : Docker Management Web UI / Simpler alternative to Portainer](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#dockge--docker-management-web-ui--simpler-alternative-to-portainer)
   * [QBittorrent](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#qbittorrent--gluetun-vpn-tunnel-using-free-protonvpn)
   * [Uptime-Kuma : Services monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#uptime-kuma--services-monitoring)
+  * [Filebrowser : Server File Management Web UI](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#filebrowser--server-file-management-web-ui)
 
 
 <br/>
