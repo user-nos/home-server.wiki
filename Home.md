@@ -11,6 +11,7 @@ Welcome to the HomeServer wiki!
   * [QBittorrent](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#qbittorrent--gluetun-vpn-tunnel-using-free-protonvpn)
   * [Uptime-Kuma : Services monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#uptime-kuma--services-monitoring)
   * [Filebrowser : Server File Management Web UI](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#filebrowser--server-file-management-web-ui)
+  * [Glance : Server Homepage]()
 
 
 <br/>
