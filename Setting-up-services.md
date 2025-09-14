@@ -126,12 +126,26 @@ Filebrowser is a self-hosted file managing interface that allows you to manage f
 Official github here: https://github.com/glanceapp/glance  
 Configuration documentation here: https://github.com/glanceapp/glance/blob/main/docs/configuration.md  
 Glance is basically a homepage you can set up to on your server. It has many widgets, so many that for me, i will be using it as both my server homepage and a landing page that i can point any of my browser to open.  
-- - Create a subfolder for 'glance'
+- Create a subfolder for 'glance'
 - Create a docker compose file for it (available in this repo) along with the other folders and files it needs for proper function (folders: assets, config; files: glance.yml, home.yml, user.css; some of these files are optional, it's up to you to decide how you want to structure your files/homepage).
 - Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
 - Run the command `docker compose up -d` to download the image, and start the Glance container in detached mode.
 - Then, login into NPM and create another proxy host and point it to the glance container and to the port `8080`
 - Access your glance web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
+# Dozzle : Docker Logs Monitoring
+Official website: https://dozzle.dev  
+Official github: https://github.com/amir20/dozzle  
+Dozzle is an open-source project sponsored by Docker OSS. It is a log viewer designed to simplify monitoring and debugging containers.  
+- Create a subfolder for 'dozzle'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the Dozzle container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the dozzle container and to the port `8080`
+- Access your dozzle web UI on the domain name you created for it in NPM. 
 
 <br/>
 <br/>
