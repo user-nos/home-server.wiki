@@ -13,6 +13,7 @@ Welcome to the HomeServer wiki!
   * [Filebrowser : Server File Management Web UI](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#filebrowser--server-file-management-web-ui)
   * [Glance : Server Homepage](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#glance--server-homepage)
   * [Dozzle : Docker Logs Monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#dozzle--docker-logs-monitoring)
+  * [Watchtower : Docker Containers Updater](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#watchtower--docker-containers-updater)
 
 
 <br/>
