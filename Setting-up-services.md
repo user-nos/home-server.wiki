@@ -150,3 +150,14 @@ Dozzle is an open-source project sponsored by Docker OSS. It is a log viewer des
 <br/>
 <br/>
 
+# Watchtower : Docker Containers Updater
+Official website: https://containrrr.dev/watchtower/  
+With watchtower you can update the running version of your containerized app simply by pushing a new image to the Docker Hub or your own image registry. Watchtower will pull down your new image, gracefully shut down your existing container and restart it with the same options that were used when it was deployed initially.  
+- Create a subfolder for 'watchtower'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the watchtower container in detached mode.
+
+<br/>
+<br/>
+
