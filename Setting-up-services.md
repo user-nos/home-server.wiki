@@ -161,3 +161,18 @@ With watchtower you can update the running version of your containerized app sim
 <br/>
 <br/>
 
+# Beszel : Server Monitoring
+Official website: https://beszel.dev/guide/getting-started  
+Beszel is a lightweight server monitoring platform that includes Docker statistics, historical data, and alert functions. It has a friendly web interface, simple configuration, and is ready to use out of the box. It supports automatic backup, multi-user, OAuth authentication, and API access.  
+- Create a subfolder for 'beszel'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the beszel container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the beszel container and to the port `8090`
+- Access your beszel web UI on the domain name you created for it in NPM. 
+- Then, click on the "Add System" button to input the details for the system you want to monitor and copy the docker-compose for the agent it provides.
+- Next up, you need to spin up the docker compose file you copied to start the beszel agent for getting your server stats.
+
+<br/>
+<br/>
+
