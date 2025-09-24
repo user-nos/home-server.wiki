@@ -15,6 +15,7 @@ Welcome to the HomeServer wiki!
   * [Dozzle : Docker Logs Monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#dozzle--docker-logs-monitoring)
   * [Watchtower : Docker Containers Updater](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#watchtower--docker-containers-updater)
   * [Beszel : Server Monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#beszel--server-monitoring)
+  * [Frigate : Local NVR](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#frigate--local-nvr)
 
 
 <br/>
