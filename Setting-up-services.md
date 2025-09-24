@@ -176,3 +176,16 @@ Beszel is a lightweight server monitoring platform that includes Docker statisti
 <br/>
 <br/>
 
+# Frigate : Local NVR
+Official website: https://docs.frigate.video/  
+A complete and local NVR designed for Home Assistant with AI object detection. Uses OpenCV and Tensorflow to perform realtime object detection locally for IP cameras.  
+- Create a subfolder for 'frigate'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the frigate container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the frigate container and to the port `8971` in 'https' mode
+- Access your frigate web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
