@@ -16,6 +16,7 @@ Welcome to the HomeServer wiki!
   * [Watchtower : Docker Containers Updater](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#watchtower--docker-containers-updater)
   * [Beszel : Server Monitoring](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#beszel--server-monitoring)
   * [Frigate : Local NVR](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#frigate--local-nvr)
+  * [Speedtest Tracker](https://github.com/user-nos/HomeServer/wiki/Setting-up-services#speedtest-tracker--internet-speed-tracker)
 
 
 <br/>
