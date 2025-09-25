@@ -189,3 +189,16 @@ A complete and local NVR designed for Home Assistant with AI object detection. U
 <br/>
 <br/>
 
+# Speedtest-tracker : Internet Speed Tracker
+Official page: https://docs.speedtest-tracker.dev/  
+Speedtest Tracker is a self-hosted application that monitors the performance and uptime of your internet connection. Build using Laravel and Speedtest CLI from Ookla®, deployable with Docker.  
+- Create a subfolder for 'speedtest-tracker'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the speedtest-tracker container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the speedtest-tracker container and to the port `443` in 'https' mode
+- Access your speedtest-tracker web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
