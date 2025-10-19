@@ -202,3 +202,17 @@ Speedtest Tracker is a self-hosted application that monitors the performance and
 <br/>
 <br/>
 
+# YTPTube : Media Downloader
+Official github: https://github.com/arabcoders/ytptube?tab=readme-ov-file  
+YT-DLP github: https://github.com/yt-dlp/yt-dlp  
+YTPTube is a web-based GUI for [yt-dlp](https://github.com/yt-dlp/yt-dlp), designed to make downloading videos from video platforms easier and user-friendly. It supports downloading playlists, channels, live streams and includes features like scheduling downloads, sending notifications, and built-in video player.  
+- Create a subfolder for 'ytptube'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the ytptube container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the ytptube container and to the port `8080` in 'http' mode
+- Access your ytptube web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
