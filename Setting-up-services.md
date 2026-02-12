@@ -216,3 +216,17 @@ YTPTube is a web-based GUI for [yt-dlp](https://github.com/yt-dlp/yt-dlp), desig
 <br/>
 <br/>
 
+# IT-Tools: IT Tools Kit
+Official github: https://github.com/CorentinTh/it-tools  
+Official site: https://it-tools.tech/  
+IT Tools is a utility container providing various information technology tools.  
+- Create a subfolder for 'it-tools'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the it-tools container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the it-ttols container and to the port `80` in 'http' mode
+- Access your it-tools web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
