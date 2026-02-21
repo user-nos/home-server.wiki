@@ -244,3 +244,17 @@ Ntfy (pronounced notify) is a simple HTTP-based pub-sub notification service. It
 <br/>
 <br/>
 
+# Apprise: Centralized Notifications manager/api
+Official documentation: https://appriseit.com/api/  
+Official github: https://github.com/caronc/apprise-api/  
+The Apprise API is a web-based gateway to the Apprise library. It provides a RESTful interface to send notifications, allowing you to centralize your notification configuration and trigger alerts from systems that might not support Python or the CLI directly.  
+- Create a subfolder for 'apprise'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the apprise container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the apprise container and to the port `8000` in 'http' mode
+- Access your apprise web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
