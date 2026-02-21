@@ -224,8 +224,22 @@ IT Tools is a utility container providing various information technology tools.
 - Create a docker compose file for it (available in this repo).
 - Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
 - Run the command `docker compose up -d` to download the image, and start the it-tools container in detached mode.
-- Then, login into NPM and create another proxy host and point it to the it-ttols container and to the port `80` in 'http' mode
+- Then, login into NPM and create another proxy host and point it to the it-tools container and to the port `80` in 'http' mode
 - Access your it-tools web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
+# Ntfy: Self-hosted Notifications service
+Official documentation: https://docs.ntfy.sh/install/  
+Official site: https://ntfy.sh/  
+Ntfy (pronounced notify) is a simple HTTP-based pub-sub notification service. It allows you to send notifications to your phone or desktop via scripts from any computer, and/or using a REST API. It's infinitely flexible, and 100% free software.  
+- Create a subfolder for 'ntfy'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the ntfy container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the ntfy container and to the port `80` in 'http' mode
+- Access your ntfy web UI on the domain name you created for it in NPM. 
 
 <br/>
 <br/>
