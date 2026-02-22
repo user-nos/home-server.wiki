@@ -19,6 +19,9 @@ Welcome to the HomeServer wiki!
   - [Speedtest Tracker : Internet Speed Tracker](https://github.com/user-nos/home-server/wiki/Setting-up-services#speedtest-tracker--internet-speed-tracker)
   - [YTPTube : Media Downloader](https://github.com/user-nos/home-server/wiki/Setting-up-services#ytptube--media-downloader)
   - [IT-Tools : IT Tools kit](https://github.com/user-nos/home-server/wiki/Setting-up-services#it-tools-it-tools-kit)
+  - [Ntfy: Self-hosted Notifications service](https://github.com/user-nos/home-server/wiki/Setting-up-services#ntfy-self-hosted-notifications-service)
+  - [Apprise: Centralized Notifications manager/api](https://github.com/user-nos/home-server/wiki/Setting-up-services#apprise-centralized-notifications-managerapi)
+  - [Dockmon: Docker Manager](https://github.com/user-nos/home-server/wiki/Setting-up-services#dockmon-docker-manager)
 
 
 <br/>
