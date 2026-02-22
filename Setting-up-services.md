@@ -258,3 +258,16 @@ The Apprise API is a web-based gateway to the Apprise library. It provides a RES
 <br/>
 <br/>
 
+# Dockmon: Docker Manager
+Official github & documentation: https://github.com/darthnorse/dockmon  
+Dockmon is a comprehensive Docker container monitoring and management platform with real-time monitoring, intelligent auto-restart, multi-channel alerting, and complete event logging.  
+- Create a subfolder for 'dockmon'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the dockmon container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the dockmon container and to the port `80` in 'http' mode
+- Access your dockmon web UI on the domain name you created for it in NPM. 
+
+<br/>
+<br/>
+
