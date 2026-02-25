@@ -271,3 +271,17 @@ Dockmon is a comprehensive Docker container monitoring and management platform w
 <br/>
 <br/>
 
+# Termix: SSH Server Manager
+Official github: https://github.com/Termix-SSH/Termix  
+Official website/documentation: https://docs.termix.site/install  
+Termix is an open-source, forever-free, self-hosted all-in-one server management platform. It provides a multi-platform solution for managing your servers and infrastructure through a single, intuitive interface. Termix offers SSH terminal access, SSH tunneling capabilities, remote file management, and many other tools.  
+- Create a subfolder for 'termix'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the termix container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the termix container and to the port `8080` in 'http' mode
+- Access your termix web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
