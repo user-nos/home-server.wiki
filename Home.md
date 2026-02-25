@@ -22,6 +22,7 @@ Welcome to the HomeServer wiki!
   - [Ntfy: Self-hosted Notifications service](https://github.com/user-nos/home-server/wiki/Setting-up-services#ntfy-self-hosted-notifications-service)
   - [Apprise: Centralized Notifications manager/api](https://github.com/user-nos/home-server/wiki/Setting-up-services#apprise-centralized-notifications-managerapi)
   - [Dockmon: Docker Manager](https://github.com/user-nos/home-server/wiki/Setting-up-services#dockmon-docker-manager)
+  - [Termix: SSH Server Manager](https://github.com/user-nos/home-server/wiki/Setting-up-services#termix-ssh-server-manager)
 
 
 <br/>
