@@ -285,3 +285,15 @@ Termix is an open-source, forever-free, self-hosted all-in-one server management
 <br/>
 <br/>
 
+# Anchor: An offline first, self hostable note taking application
+Official github: https://github.com/ZhFahim/anchor  
+Anchor is an offline first, self hostable note taking application. Anchor focuses on speed, privacy, simplicity, and reliability across mobile and web. Notes are stored locally, editable offline, and synced across devices when online.  
+- Create a subfolder for 'anchor'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the anchor container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the anchor container and to the port `3000` in 'http' mode
+- Access your anchor web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
