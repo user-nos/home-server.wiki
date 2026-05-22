@@ -297,3 +297,17 @@ Anchor is an offline first, self hostable note taking application. Anchor focuse
 
 <br/>
 <br/>
+
+# Immich: Photo and Video Manager
+Official github: https://github.com/immich-app/immich  
+Official documentation: https://docs.immich.app/overview/quick-start/  
+High performance self-hosted photo and video management solution.    
+- Create a subfolder for 'immich'
+- Create a docker compose file for it (available in this repo).
+- Open a terminal or command prompt and navigate to the directory where you saved the docker-compose.yml file. 
+- Run the command `docker compose up -d` to download the image, and start the anchor container in detached mode.
+- Then, login into NPM and create another proxy host and point it to the immich container and to the port `2283` in 'http' mode
+- Access your immich web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
