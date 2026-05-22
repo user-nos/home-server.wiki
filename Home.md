@@ -23,7 +23,8 @@ Welcome to the HomeServer wiki!
   - [Apprise: Centralized Notifications manager/api](https://github.com/user-nos/home-server/wiki/Setting-up-services#apprise-centralized-notifications-managerapi)
   - [Dockmon: Docker Manager](https://github.com/user-nos/home-server/wiki/Setting-up-services#dockmon-docker-manager)
   - [Termix: SSH Server Manager](https://github.com/user-nos/home-server/wiki/Setting-up-services#termix-ssh-server-manager)
-  - [Anchor: An offiline first self hostable note taking application](https://github.com/user-nos/home-server/wiki/Setting-up-services#anchor-an-offline-first-self-hostable-note-taking-application)
+  - [Anchor: An offline first self hostable note taking application](https://github.com/user-nos/home-server/wiki/Setting-up-services#anchor-an-offline-first-self-hostable-note-taking-application)
+  - [Immich: Photo and Video Manager](https://github.com/user-nos/home-server/wiki/Setting-up-services#immich-photo-and-video-manager)
 
 
 <br/>
