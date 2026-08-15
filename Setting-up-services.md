@@ -96,7 +96,7 @@ Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/bl
 <br/>
 <br/>
 
-# Prowlarr  
+# Prowlarr: Torrent Indexer
 Get docker compose sample for prowlarr here: https://docs.linuxserver.io/images/docker-prowlarr/ <br/>
 [Prowlarr](https://github.com/Prowlarr/Prowlarr) is a indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps. Prowlarr supports both Torrent Trackers and Usenet Indexers. It integrates seamlessly with Sonarr, Radarr, Lidarr, and Readarr offering complete management of your indexers with no per app Indexer setup required
 - The docker compose is added in the Qbittorrent's docker compose file because they use each other so need to run on the same network, run the docker-compose.yml file in this repo already configured for qbittorrent and prowlarr with `docker compose up -d`
