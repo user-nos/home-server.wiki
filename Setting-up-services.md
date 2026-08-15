@@ -96,6 +96,17 @@ Get gluetun docker compose sample here: https://github.com/qdm12/gluetun-wiki/bl
 <br/>
 <br/>
 
+# Prowlarr  
+Get docker compose sample for prowlarr here: https://docs.linuxserver.io/images/docker-prowlarr/ <br/>
+[Prowlarr](https://github.com/Prowlarr/Prowlarr) is a indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps. Prowlarr supports both Torrent Trackers and Usenet Indexers. It integrates seamlessly with Sonarr, Radarr, Lidarr, and Readarr offering complete management of your indexers with no per app Indexer setup required
+- The docker compose is added in the Qbittorrent's docker compose file because they use each other so need to run on the same network, run the docker-compose.yml file in this repo already configured for qbittorrent and prowlarr with `docker compose up -d`
+- Obviously you need to check the path whether you need to create them or change them according to your path
+- Then, login into NPM and create another proxy host and point it to the machine running prowlarr IP address and to the port `9696`
+- Access your prowlarr web UI on the domain name you created for it in NPM.
+
+<br/>
+<br/>
+
 # Uptime-Kuma : Services monitoring
 Official github page here: https://github.com/louislam/uptime-kuma  
 - To deploy Uptime Kuma using Docker Compose, a `docker-compose.yml` file is created to define the service and its configuration. This method simplifies the setup and management of the Uptime Kuma instance.  
